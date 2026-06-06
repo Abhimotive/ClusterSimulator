@@ -8,6 +8,7 @@ ClusterController::ClusterController()
 void ClusterController::update()
 {
     m_vehicleData.speed += 5;
+    
     if(m_vehicleData.speed > 220)
     {
         m_vehicleData.speed = 0;
